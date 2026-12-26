@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/38h31o0r7am-h.js"
+3:"/_next/static/chunks/35kl32s8um51_.js"
+4:"/_next/static/chunks/3i_6nt92sd_9k.js"
+5:"/_next/static/chunks/3539m5gai2lys.js"
+6:"/_next/static/chunks/3fxjyhwe6k4qr.js"
+7:"/_next/static/chunks/26fs0zs75t43r.js"
+8:"/_next/static/chunks/1wa9uo802zat0.js"
+9:I[34091,["$2","$3","$4","$5","$6","$7","$8"],"SiteShell"]
+a:I[98099,["$2","$3","$4","$5","$6","$7","$8"],"NotFoundView"]
+c:I[91763,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+d:I[94108,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+10:I[99357,["$2","$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[99357,["$2","$3","$4","$5","$6","$7","$8"],"$13"]
+16:"MetadataBoundary"
+17:I[99357,["$2","$3","$4","$5","$6","$7","$8"],"$16"]
+19:I[88949,[],"default",1]
+:HL["/_next/static/chunks/04hmlxzshty2_.css","style"]
+:HL["/_next/static/chunks/2wg8nt397yeqq.css","style"]
+e:X
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[null,null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
+b:[["children",{"s":"/_not-found","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
+0:{"P":null,"c":["","_not-found"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/04hmlxzshty2_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2wg8nt397yeqq.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/38h31o0r7am-h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/35kl32s8um51_.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3i_6nt92sd_9k.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/3539m5gai2lys.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/3fxjyhwe6k4qr.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/_next/static/chunks/26fs0zs75t43r.js","async":true,"nonce":"$undefined"}],["$","script","script-6",{"src":"/_next/static/chunks/1wa9uo802zat0.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":["$","body",null,{"className":"bg-background text-foreground antialiased selection:bg-primary/15 selection:text-primary","children":[["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/brand/azma-favicon.svg"}],["$","link",null,{"rel":"apple-touch-icon","href":"/brand/azma-icon-180.png"}],["$","$L9",null,{"notFound":true,"children":["$","$La",null,{}]}],["$","p",null,{"className":"fixed bottom-3 left-3 z-50 rounded-lg bg-foreground/90 px-3 py-1.5 text-[11px] text-background","children":"پیش‌نمایش؛ سایت هنوز رسمی نیست و بعضی صفحه‌ها متن قالب را دارند"}]]}]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"9g2CjReNECHiTEqE3mkQz"}
+e:C
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+12:null
+18:[["$","title","0",{"children":"صفحه پیدا نشد | آزما"}]]
