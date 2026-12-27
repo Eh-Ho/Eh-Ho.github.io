@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0074ehk20i9wt.js"
+3:"/_next/static/chunks/06fo0uv5apzj1.js"
+4:"/_next/static/chunks/21z39iokm3lf7.js"
+5:"/_next/static/chunks/329csg9t1spdg.js"
+6:I[34091,["$2","$3","$4","$5"],"SiteShell"]
+7:I[10846,["$2","$3","$4","$5"],"default"]
+8:I[26164,["$2","$3","$4","$5"],"default"]
+9:"/_next/static/chunks/35bh4_j935uls.js"
+a:"/_next/static/chunks/2cq0qcvdc6iob.js"
+b:I[98099,["$2","$3","$4","$5","$9","$a"],"NotFoundView"]
+11:I[56294,["$2","$3","$4","$5"],"OutletBoundary"]
+12:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[56294,["$2","$3","$4","$5"],"$14"]
+17:"MetadataBoundary"
+18:I[56294,["$2","$3","$4","$5"],"$17"]
+1a:I[99276,["$2","$3","$4","$5"],"default",1]
+:HL["/_next/static/chunks/2vge8ugr4-vzh.css","style"]
+:HC["/",""]
+d:X
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L10",[["$","script","script-0",{"src":"/_next/static/chunks/1uw0dwy2qfm7d.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3sl0dz2z8xgcz.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":false,"v":null}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"cloud-vs-onpremise-crm","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qf"}]]
+c:[["children",{"s":"blog","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$d"},"c":"$Qe"}]]
+0:{"P":null,"c":["","blog","cloud-vs-onpremise-crm",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2vge8ugr4-vzh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0074ehk20i9wt.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/06fo0uv5apzj1.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/21z39iokm3lf7.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/329csg9t1spdg.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":["$","body",null,{"className":"bg-[#FAF9FD] text-[#29233A] antialiased selection:bg-[#55418C]/15 selection:text-[#55418C]","children":[["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/assets/azma-favicon.svg"}],["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lb",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2vge8ugr4-vzh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"rRwrO5cDWSAI5lK4zwQov"}
+1b:"/_next/static/chunks/1uw0dwy2qfm7d.js"
+1c:"/_next/static/chunks/3sl0dz2z8xgcz.js"
+1d:I[54016,["$2","$3","$4","$5","$1b","$1c"],"BlogPostPage"]
+d:C
+10:[["$","$L1d","cloud-vs-onpremise-crm",{"slug":"cloud-vs-onpremise-crm"}]]
+16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+13:null
+19:[["$","title","0",{"children":"Cloud vs. installed CRM: which costs less for Iranian businesses? | Telina blog"}],["$","meta","1",{"name":"description","content":"A close look at hidden server and upkeep costs, remote team access and setup speed when choosing between cloud CRM and locally installed software."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://eh-ho.github.io/blog/cloud-vs-onpremise-crm/"}],["$","meta","4",{"property":"og:title","content":"Cloud vs. installed CRM: which costs less for Iranian businesses? | Telina blog"}],["$","meta","5",{"property":"og:description","content":"A close look at hidden server and upkeep costs, remote team access and setup speed when choosing between cloud CRM and locally installed software."}],["$","meta","6",{"property":"og:url","content":"https://eh-ho.github.io/blog/cloud-vs-onpremise-crm/"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:image","content":"https://eh-ho.github.io/assets/blog/cloud-crm-guide.webp"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Cloud vs. installed CRM: which costs less for Iranian businesses? | Telina blog"}],["$","meta","12",{"name":"twitter:description","content":"A close look at hidden server and upkeep costs, remote team access and setup speed when choosing between cloud CRM and locally installed software."}],["$","meta","13",{"name":"twitter:image","content":"https://eh-ho.github.io/assets/blog/cloud-crm-guide.webp"}]]
